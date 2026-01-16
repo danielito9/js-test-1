@@ -1,0 +1,69 @@
+{
+    "categories": [
+      {
+        "id": 1,
+        "title": "Электроника",
+        "slug": "electronics"
+      },
+      {
+        "id": 2,
+        "title": "Одежда",
+        "slug": "clothes"
+      },
+      {
+        "id": 3,
+        "title": "Книги",
+        "slug": "books"
+      }
+    ],
+  
+    "products": [
+      {
+        "id": 101,
+        "title": "iPhone 14",
+        "price": 999,
+        "categoryId": 1,
+        "description": "Смартфон от Apple",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/IPhone_13_and_iPhone_14_Plus.jpg",
+        "inStock": true
+      },
+      {
+        "id": 102,
+        "title": "Ноутбук Lenovo",
+        "price": 750,
+        "categoryId": 1,
+        "description": "Рабочий ноутбук для учёбы",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/ThinkPad_T400_Model7417.jpg",
+        "inStock": true
+      },
+      {
+        "id": 201,
+        "title": "Футболка Nike",
+        "price": 35,
+        "categoryId": 2,
+        "description": "Спортивная футболка",
+        "image": "https://images.unsplash.com/photo-1585032767761-878270336a0b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200",
+        "inStock": false
+      },
+      {
+        "id": 202,
+        "title": "Джинсы Levi’s",
+        "price": 120,
+        "categoryId": 2,
+        "description": "Классические джинсы",
+        "image": "https://images.unsplash.com/photo-1673173044444-ccca550d4a8f?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200",
+        "inStock": true
+      },
+      {
+        "id": 301,
+        "title": "React для начинающих",
+        "price": 25,
+        "categoryId": 3,
+        "description": "Книга по React",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/React.svg",
+        "inStock": true
+      }
+    ]
+    
+  }
+  
